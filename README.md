@@ -10,7 +10,7 @@ Used bias and weights to iterate through n_iterations to give the most accurate 
 
 **2. Linear Regression (with Ordinary Least Squares)**
 Used the mathematical formula,
-$$
-\theta = (X^T X)^{-1} X^T y 
-$$
+```math
+\(\theta = \)(X^T X)^{-1} X^T y
+```
 (theta is an array of all thetas across the weights)
